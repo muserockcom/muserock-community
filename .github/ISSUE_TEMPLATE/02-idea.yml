@@ -1,21 +1,21 @@
-name: 功能建议 · Feature request
-description: 分享你希望 MuseRock 支持的使用场景。 Tell us what you want to do.
+name: Feature request · 功能建议
+description: Tell us what you want to do. 分享你希望 MuseRock 支持的使用场景。
 body:
 - type: markdown
   attributes:
-    value: 公开可见，请移除隐私信息。Public issue. Please redact private data.
+    value: This issue is public. Remove private information before posting. You can write in English or Chinese. 公开可见，请移除隐私信息。欢迎使用中文反馈。
 - type: textarea
   id: scenario
   attributes:
-    label: 想完成什么 · What are you trying to do?
-    description: 例如相机和录音笔分别录制后自动同步。 Describe a real use case.
+    label: What are you trying to do? · 想完成什么
+    description: For example, you want to sync a camera video with a separate audio recording. 例如相机和录音笔分别录制后自动同步。
   validations:
     required: true
 - type: textarea
   id: outcome
   attributes:
-    label: 希望怎样操作 · Desired workflow
-    description: 可选，请说明目前的困难或理想结果。 What would make it easier?
+    label: Desired workflow · 希望怎样操作
+    description: What would make it easier? 可选，请说明目前的困难或理想结果。
   validations:
     required: false
 title: '[Idea] '

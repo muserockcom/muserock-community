@@ -1,6 +1,6 @@
-# 虚拟摄影灯 · Virtual lamp
+# Virtual lamp
 
-Python 3.9+，仅标准库。在仓库根目录运行。无需安装 MuseRock、连接硬件或开启蓝牙。
+Run the following commands from the repository root with Python 3.9 or later. The demo uses only the standard library. You can run it without MuseRock, Bluetooth, or a physical lamp.
 
 Windows PowerShell
 
