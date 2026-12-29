@@ -1,0 +1,28 @@
+name: 设备与插件 · Devices and plugins
+description: 设备兼容性、硬件插件协议、示例及审核建议。 Ask about hardware, protocols or plugin development.
+body:
+- type: markdown
+  attributes:
+    value: 公开可见，请移除隐私信息。Public issue. Please redact private data.
+- type: textarea
+  id: topic
+  attributes:
+    label: 设备或协议版本 · Device or protocol
+    description: 设备型号和系统，或协议版本。无需序列号。 Omit serial numbers.
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: 问题或建议 · Details
+    description: 请说明连接方式、预期行为和实际结果。 Include expected and actual behavior.
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: 公开源码 · Public source (optional)
+    description: 可选，请提供公开仓库、提交号、许可证和构建说明，不要上传 DLL。 Public repo, commit and build steps only. No binaries.
+  validations:
+    required: false
+title: '[Plugin] '

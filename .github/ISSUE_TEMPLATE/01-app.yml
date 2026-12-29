@@ -1,0 +1,28 @@
+name: App 问题 · App bug
+description: Windows 或 Mac 上遇到的问题，包括无法确定原因的故障。 Report a Windows or Mac issue here, even if the cause is unclear.
+body:
+- type: markdown
+  attributes:
+    value: 公开可见，请移除隐私信息。Public issue. Please redact private data.
+- type: textarea
+  id: environment
+  attributes:
+    label: 系统和 MuseRock 版本 · OS and app version
+    description: 例如 Windows 11，版本未知也可以。 Unknown versions are OK.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: 发生了什么 · What happened?
+    description: 写下操作步骤、实际结果和期望结果。 Include steps, expected result and actual result.
+  validations:
+    required: true
+- type: textarea
+  id: gear
+  attributes:
+    label: 设备与连接方式 · Optional setup
+    description: 可选，例如声卡、相机、MIDI 键盘和连接方式。 Include relevant devices and connections.
+  validations:
+    required: false
+title: '[App] '

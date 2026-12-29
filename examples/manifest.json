@@ -1,0 +1,9 @@
+{
+  "id": "example.virtual-lamp",
+  "version": "0.1.0",
+  "publisher": "MuseRock Community Example",
+  "protocol": "0.1",
+  "deviceId": "virtual.lamp.1",
+  "capabilities": ["lamp.get", "lamp.on", "lamp.off"],
+  "permissions": []
+}
